@@ -1,7 +1,7 @@
 # Архив APK
 
-Сюда загружаются готовые APK Zenit Player.
+| Версия | Скачать | Размер |
+| --- | --- | --- |
+| 1.1.0 | [Zenit_Player_1.1.0.apk](https://github.com/prostokosmosjk-art/Zenit-Player/releases/download/v1.1.0/Zenit_Player_1.1.0.apk) | 93,12 МБ |
 
-Для версии 1.1.0 рекомендуемое имя: `Zenit_Player_1.1.0.apk`.
-
-После загрузки APK можно опубликовать релиз с тегом `v1.1.0` и прикрепить APK в качестве файла релиза.
+APK хранится в GitHub Releases. [Все релизы](https://github.com/prostokosmosjk-art/Zenit-Player/releases).

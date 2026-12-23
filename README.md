@@ -16,7 +16,9 @@
 
 [Релизы](https://github.com/prostokosmosjk-art/Zenit-Player/releases) · [Архив APK](archive/)
 
-Версия 1.1.0 готовится к публикации. APK пока не загружен. Поддержка MPV для прямых торрентов и переключение серий через TorrServe требуют испытаний.
+**[Скачать Zenit Player 1.1.0 — APK (93,12 МБ)](https://github.com/prostokosmosjk-art/Zenit-Player/releases/download/v1.1.0/Zenit_Player_1.1.0.apk)**
+
+Версия 1.1.0 опубликована. Поддержка MPV для прямых торрентов и переключение серий через TorrServe требуют испытаний.
 
 ## Требования
 

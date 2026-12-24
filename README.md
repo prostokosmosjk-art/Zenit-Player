@@ -16,9 +16,21 @@
 
 [Релизы](https://github.com/prostokosmosjk-art/Zenit-Player/releases) · [Архив APK](archive/)
 
-**[Скачать Zenit Player 1.1.0 — APK (93,12 МБ)](https://github.com/prostokosmosjk-art/Zenit-Player/releases/download/v1.1.0/Zenit_Player_1.1.0.apk)**
+**[Скачать Zenit Player 1.1.2 — APK (93,61 МБ)](https://github.com/prostokosmosjk-art/Zenit-Player/releases/download/v1.1.2/Zenit_Player_1.1.2.apk)**
 
-Версия 1.1.0 опубликована. Поддержка MPV для прямых торрентов и переключение серий через TorrServe требуют испытаний.
+[Страница релиза 1.1.2](https://github.com/prostokosmosjk-art/Zenit-Player/releases/tag/v1.1.2) · [4PDA](https://4pda.to/forum/index.php?showtopic=1132305&view=findpost&p=146661671)
+
+## Что нового в 1.1.2
+
+- Оптимизирован TorrentBridge: приоритеты фрагментов, предварительная загрузка и повторный поиск пиров при низкой скорости.
+- Адаптивная буферизация торрентов до 60 секунд.
+- Улучшено восстановление после перемотки, паузы и сворачивания.
+- Автоматический повтор при ошибках разбора контейнера без смены декодера.
+- Улучшено продолжение внешних торрент-файлов.
+- Настроена буферизация MPV.
+- Расширен журнал диагностики с сохранением, копированием и отправкой.
+
+Прямые торренты через MPV остаются экспериментальной функцией. Стабильность загрузки зависит от доступности пиров.
 
 ## Требования
 
